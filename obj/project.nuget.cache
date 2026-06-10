@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "15SrgHFnFxs=",
+  "success": true,
+  "projectFilePath": "/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/WikiExtractor.csproj",
+  "expectedPackageFiles": [
+    "/home/frauser/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.8/microsoft.aspnetcore.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

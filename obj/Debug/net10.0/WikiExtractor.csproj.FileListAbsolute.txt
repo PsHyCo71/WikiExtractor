@@ -1,0 +1,15 @@
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/bin/Debug/net10.0/WikiExtractor
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/bin/Debug/net10.0/WikiExtractor.deps.json
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/bin/Debug/net10.0/WikiExtractor.runtimeconfig.json
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/bin/Debug/net10.0/WikiExtractor.dll
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/bin/Debug/net10.0/WikiExtractor.pdb
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.GeneratedMSBuildEditorConfig.editorconfig
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.AssemblyInfoInputs.cache
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.AssemblyInfo.cs
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.csproj.CoreCompileInputs.cache
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.sourcelink.json
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.dll
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/refint/WikiExtractor.dll
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.pdb
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/WikiExtractor.genruntimeconfig.cache
+/home/frauser/NvME/Users/utente/Documents/Francesco/Coding/Progetti/C#/WikiExtractor/obj/Debug/net10.0/ref/WikiExtractor.dll
