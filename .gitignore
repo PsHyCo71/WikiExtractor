@@ -1,0 +1,6 @@
+#Compiled files
+obj/
+bin/
+
+#User-specific files
+appsettings.json
