@@ -6,6 +6,11 @@ public struct AI
 {
     [JsonPropertyName("candidates")]
     public List<Candidate> Candidates { get; set; }
+
+    public static implicit operator string(AI v)
+    {
+        throw new NotImplementedException();
+    }
 }
 
 public struct Candidate

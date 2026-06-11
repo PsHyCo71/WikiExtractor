@@ -1,15 +1,18 @@
 namespace WikiExtractor;
 
-using System.Net.Http.Json;
+using System.Text.Json;
 
 public class WikipediaService
 {
-    public async static Task<Wikipedia> GetWikiData(string keyword)
+    public async static Task<string?> GetWikiData(string keyword)
     {
         try
         {
             using HttpClient client = new HttpClient();
-            return await client.GetFromJsonAsync<Wikipedia>($"https://it.wikipedia.org/api/rest_v1/page/summary/{Uri.EscapeDataString(keyword)}");
+            client.DefaultRequestHeaders.Add("User-Agent", "WikiExtractor/1.0");
+            string responseStr = await client.GetStringAsync($"https://en.wikipedia.org/api/rest_v1/page/summary/{Uri.EscapeDataString(keyword)}");
+            var wikiData = JsonSerializer.Deserialize<Wikipedia>(responseStr);
+            return wikiData.Extract;
         }
         catch (HttpRequestException)
         {
